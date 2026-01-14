@@ -1,0 +1,26 @@
+.Login-container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background-color: #fad3f9;
+
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHyrZ1lfTBKyh00FGfuXGcezPCuk8FfNazlAhr-GL7YAhPTKfxGCHdCaY&s");
+
+    background-size: cover;
+}
+
+
+.Login-form{
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    border: 2px solid #ae98ea;
+    border-radius: 5px;
+    box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.1);
+    background-color: #fdc8f9;
+    justify-content: center;
+    align-items: center;
+}
